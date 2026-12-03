@@ -88,7 +88,7 @@
           {
             "name": "comparable",
             "type": "string",
-            "description": "no = should not be ranked against utilities: solar lease/PPA companies, and Texas retail providers below 12 cents/kWh whose reported revenue does not cover a full bill."
+            "description": "no = not comparable, should not be ranked against utilities: solar lease/PPA companies, and Texas retail providers reporting below 12 cents/kWh (see methodology: https://electricbillmath.com/methodology/#not-comparable)."
           },
           {
             "name": "page_url",

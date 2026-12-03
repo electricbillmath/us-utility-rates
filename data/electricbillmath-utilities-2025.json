@@ -2,7 +2,7 @@
  "title": "U.S. electric utility residential rates 2025",
  "source": "U.S. EIA Form 861 (data year 2025), OEDI ZIP-to-utility (CC BY 4.0)",
  "license": "CC BY 4.0",
- "cite": "Electric Bill Math (electricbillmath.com), utility electricity rates 2025, based on EIA Form 861 and OEDI ZIP-to-utility data. CC BY 4.0.",
+ "cite": "ElectricBillMath.com, utility electricity rates 2025, based on EIA Form 861 and OEDI ZIP-to-utility data. CC BY 4.0.",
  "url": "https://electricbillmath.com/methodology/#download",
  "rows": [
   {

@@ -3,13 +3,13 @@ message: "If you use this dataset, please cite it as below."
 type: dataset
 title: "U.S. electric utility residential rates 2025"
 authors:
-  - name: "Electric Bill Math"
+  - name: "ElectricBillMath.com"
     website: "https://electricbillmath.com/"
 license: CC-BY-4.0
 url: "https://electricbillmath.com/methodology/#download"
 repository: "https://github.com/electricbillmath/us-utility-rates"
 version: "2025"
-date-released: "2026-11-08"
+date-released: "2026-12-03"
 keywords: [electricity, utilities, electricity prices, EIA-861, energy, residential]
 references:
   - type: data

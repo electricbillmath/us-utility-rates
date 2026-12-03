@@ -1,0 +1,53 @@
+state,state_code,price_cents_per_kwh_latest_month,latest_month,price_change_vs_year_before,avg_bill_usd_per_month_2025,avg_kwh_per_month_2025,real_price_change_2015_2025,price_rank_latest_month,state_page,source,updated
+Alabama,AL,16.64,2026-09,1.5%,184.31,1145,1%,25,https://electricbillmath.com/state/al/,ElectricBillMath.com analysis of U.S. EIA data (CC BY 4.0),2026-12-03
+Alaska,AK,28.00,2026-09,2.9%,147.18,564,-3%,8,https://electricbillmath.com/state/ak/,ElectricBillMath.com analysis of U.S. EIA data (CC BY 4.0),2026-12-03
+Arizona,AZ,14.92,2026-09,-2.2%,157.15,1030,-7%,40,https://electricbillmath.com/state/az/,ElectricBillMath.com analysis of U.S. EIA data (CC BY 4.0),2026-12-03
+Arkansas,AR,14.54,2026-09,5.2%,138.42,1076,-4%,42,https://electricbillmath.com/state/ar/,ElectricBillMath.com analysis of U.S. EIA data (CC BY 4.0),2026-12-03
+California,CA,30.86,2026-09,-3.2%,154.73,494,36%,4,https://electricbillmath.com/state/ca/,ElectricBillMath.com analysis of U.S. EIA data (CC BY 4.0),2026-12-03
+Colorado,CO,17.88,2026-09,8.4%,103.30,658,-5%,20,https://electricbillmath.com/state/co/,ElectricBillMath.com analysis of U.S. EIA data (CC BY 4.0),2026-12-03
+Connecticut,CT,27.09,2026-09,-10.9%,206.46,704,3%,9,https://electricbillmath.com/state/ct/,ElectricBillMath.com analysis of U.S. EIA data (CC BY 4.0),2026-12-03
+Delaware,DE,18.89,2026-09,4.1%,157.80,920,-6%,19,https://electricbillmath.com/state/de/,ElectricBillMath.com analysis of U.S. EIA data (CC BY 4.0),2026-12-03
+District of Columbia,DC,25.82,2026-09,9.2%,140.05,639,24%,10,https://electricbillmath.com/state/dc/,ElectricBillMath.com analysis of U.S. EIA data (CC BY 4.0),2026-12-03
+Florida,FL,14.74,2026-09,-6.5%,167.86,1103,-3%,41,https://electricbillmath.com/state/fl/,ElectricBillMath.com analysis of U.S. EIA data (CC BY 4.0),2026-12-03
+Georgia,GA,16.27,2026-09,6.5%,158.70,1077,-6%,28,https://electricbillmath.com/state/ga/,ElectricBillMath.com analysis of U.S. EIA data (CC BY 4.0),2026-12-03
+Hawaii,HI,48.31,2026-09,22.2%,207.89,515,0%,1,https://electricbillmath.com/state/hi/,ElectricBillMath.com analysis of U.S. EIA data (CC BY 4.0),2026-12-03
+Idaho,ID,14.39,2026-09,15.1%,110.36,933,-12%,44,https://electricbillmath.com/state/id/,ElectricBillMath.com analysis of U.S. EIA data (CC BY 4.0),2026-12-03
+Illinois,IL,19.14,2026-09,0.7%,126.59,716,4%,17,https://electricbillmath.com/state/il/,ElectricBillMath.com analysis of U.S. EIA data (CC BY 4.0),2026-12-03
+Indiana,IN,17.05,2026-09,0.4%,149.72,938,2%,23,https://electricbillmath.com/state/in/,ElectricBillMath.com analysis of U.S. EIA data (CC BY 4.0),2026-12-03
+Iowa,IA,14.99,2026-09,2.2%,117.30,861,-14%,38,https://electricbillmath.com/state/ia/,ElectricBillMath.com analysis of U.S. EIA data (CC BY 4.0),2026-12-03
+Kansas,KS,15.83,2026-09,5.1%,126.42,876,-14%,32,https://electricbillmath.com/state/ks/,ElectricBillMath.com analysis of U.S. EIA data (CC BY 4.0),2026-12-03
+Kentucky,KY,13.54,2026-09,1.0%,143.72,1094,-6%,47,https://electricbillmath.com/state/ky/,ElectricBillMath.com analysis of U.S. EIA data (CC BY 4.0),2026-12-03
+Louisiana,LA,13.33,2026-09,8.1%,153.32,1225,-1%,49,https://electricbillmath.com/state/la/,ElectricBillMath.com analysis of U.S. EIA data (CC BY 4.0),2026-12-03
+Maine,ME,31.29,2026-09,12.2%,147.67,533,31%,2,https://electricbillmath.com/state/me/,ElectricBillMath.com analysis of U.S. EIA data (CC BY 4.0),2026-12-03
+Maryland,MD,21.54,2026-09,2.1%,184.42,944,4%,15,https://electricbillmath.com/state/md/,ElectricBillMath.com analysis of U.S. EIA data (CC BY 4.0),2026-12-03
+Massachusetts,MA,30.97,2026-09,2.2%,181.08,596,13%,3,https://electricbillmath.com/state/ma/,ElectricBillMath.com analysis of U.S. EIA data (CC BY 4.0),2026-12-03
+Michigan,MI,23.17,2026-09,9.2%,127.17,635,2%,13,https://electricbillmath.com/state/mi/,ElectricBillMath.com analysis of U.S. EIA data (CC BY 4.0),2026-12-03
+Minnesota,MN,17.37,2026-09,1.8%,117.67,743,-4%,22,https://electricbillmath.com/state/mn/,ElectricBillMath.com analysis of U.S. EIA data (CC BY 4.0),2026-12-03
+Mississippi,MS,14.47,2026-09,3.7%,166.05,1184,-8%,43,https://electricbillmath.com/state/ms/,ElectricBillMath.com analysis of U.S. EIA data (CC BY 4.0),2026-12-03
+Missouri,MO,16.01,2026-09,2.5%,137.97,1037,-13%,30,https://electricbillmath.com/state/mo/,ElectricBillMath.com analysis of U.S. EIA data (CC BY 4.0),2026-12-03
+Montana,MT,15.69,2026-09,7.2%,110.80,853,-12%,34,https://electricbillmath.com/state/mt/,ElectricBillMath.com analysis of U.S. EIA data (CC BY 4.0),2026-12-03
+Nebraska,NE,13.87,2026-09,3.0%,117.23,973,-16%,46,https://electricbillmath.com/state/ne/,ElectricBillMath.com analysis of U.S. EIA data (CC BY 4.0),2026-12-03
+Nevada,NV,13.25,2026-09,-0.2%,115.07,868,-23%,51,https://electricbillmath.com/state/nv/,ElectricBillMath.com analysis of U.S. EIA data (CC BY 4.0),2026-12-03
+New Hampshire,NH,29.17,2026-09,5.2%,156.94,640,-2%,6,https://electricbillmath.com/state/nh/,ElectricBillMath.com analysis of U.S. EIA data (CC BY 4.0),2026-12-03
+New Jersey,NJ,24.64,2026-09,5.7%,150.59,670,5%,12,https://electricbillmath.com/state/nj/,ElectricBillMath.com analysis of U.S. EIA data (CC BY 4.0),2026-12-03
+New Mexico,NM,16.96,2026-09,4.3%,94.65,638,-12%,24,https://electricbillmath.com/state/nm/,ElectricBillMath.com analysis of U.S. EIA data (CC BY 4.0),2026-12-03
+New York,NY,28.42,2026-09,4.2%,154.75,586,5%,7,https://electricbillmath.com/state/ny/,ElectricBillMath.com analysis of U.S. EIA data (CC BY 4.0),2026-12-03
+North Carolina,NC,15.41,2026-09,2.2%,146.14,1044,-9%,35,https://electricbillmath.com/state/nc/,ElectricBillMath.com analysis of U.S. EIA data (CC BY 4.0),2026-12-03
+North Dakota,ND,14.29,2026-09,4.7%,126.40,1070,-10%,45,https://electricbillmath.com/state/nd/,ElectricBillMath.com analysis of U.S. EIA data (CC BY 4.0),2026-12-03
+Ohio,OH,19.09,2026-09,8.9%,147.74,874,-3%,18,https://electricbillmath.com/state/oh/,ElectricBillMath.com analysis of U.S. EIA data (CC BY 4.0),2026-12-03
+Oklahoma,OK,15.22,2026-09,2.2%,140.52,1064,-4%,36,https://electricbillmath.com/state/ok/,ElectricBillMath.com analysis of U.S. EIA data (CC BY 4.0),2026-12-03
+Oregon,OR,15.73,2026-09,-1.9%,133.89,866,7%,33,https://electricbillmath.com/state/or/,ElectricBillMath.com analysis of U.S. EIA data (CC BY 4.0),2026-12-03
+Pennsylvania,PA,22.20,2026-09,8.7%,161.90,839,4%,14,https://electricbillmath.com/state/pa/,ElectricBillMath.com analysis of U.S. EIA data (CC BY 4.0),2026-12-03
+Rhode Island,RI,29.93,2026-09,5.6%,165.62,562,13%,5,https://electricbillmath.com/state/ri/,ElectricBillMath.com analysis of U.S. EIA data (CC BY 4.0),2026-12-03
+South Carolina,SC,16.50,2026-09,6.4%,161.21,1066,-11%,26,https://electricbillmath.com/state/sc/,ElectricBillMath.com analysis of U.S. EIA data (CC BY 4.0),2026-12-03
+South Dakota,SD,16.31,2026-09,11.1%,131.10,984,-11%,27,https://electricbillmath.com/state/sd/,ElectricBillMath.com analysis of U.S. EIA data (CC BY 4.0),2026-12-03
+Tennessee,TN,13.29,2026-09,-0.1%,156.03,1180,-6%,50,https://electricbillmath.com/state/tn/,ElectricBillMath.com analysis of U.S. EIA data (CC BY 4.0),2026-12-03
+Texas,TX,15.91,2026-09,0.9%,170.95,1110,-2%,31,https://electricbillmath.com/state/tx/,ElectricBillMath.com analysis of U.S. EIA data (CC BY 4.0),2026-12-03
+Utah,UT,13.41,2026-09,-4.4%,99.06,761,-12%,48,https://electricbillmath.com/state/ut/,ElectricBillMath.com analysis of U.S. EIA data (CC BY 4.0),2026-12-03
+Vermont,VT,24.83,2026-09,4.4%,134.78,591,-2%,11,https://electricbillmath.com/state/vt/,ElectricBillMath.com analysis of U.S. EIA data (CC BY 4.0),2026-12-03
+Virginia,VA,17.74,2026-09,6.8%,163.05,1067,-1%,21,https://electricbillmath.com/state/va/,ElectricBillMath.com analysis of U.S. EIA data (CC BY 4.0),2026-12-03
+Washington,WA,15.00,2026-09,8.7%,124.41,945,7%,37,https://electricbillmath.com/state/wa/,ElectricBillMath.com analysis of U.S. EIA data (CC BY 4.0),2026-12-03
+West Virginia,WV,16.23,2026-09,0.7%,165.13,1073,12%,29,https://electricbillmath.com/state/wv/,ElectricBillMath.com analysis of U.S. EIA data (CC BY 4.0),2026-12-03
+Wisconsin,WI,19.42,2026-09,4.2%,120.60,667,-6%,16,https://electricbillmath.com/state/wi/,ElectricBillMath.com analysis of U.S. EIA data (CC BY 4.0),2026-12-03
+Wyoming,WY,14.96,2026-09,-0.1%,111.59,835,-10%,39,https://electricbillmath.com/state/wy/,ElectricBillMath.com analysis of U.S. EIA data (CC BY 4.0),2026-12-03
+United States,US,18.17,2026-09,0.7%,150.68,874,,,https://electricbillmath.com/average-electric-bill/,ElectricBillMath.com analysis of U.S. EIA data (CC BY 4.0),2026-12-03
